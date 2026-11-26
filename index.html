@@ -33,12 +33,11 @@
   "areaServed": {"@type": "Country", "name": "Россия"},
   "knowsAbout": ["коттеджные посёлки", "мастер-план посёлка", "генплан коттеджного посёлка", "проекты домов", "ландшафтная архитектура", "интерьеры"],
   "email": "bureau.A510@gmail.com",
-  "telephone": "+7 495 532-70-54",
   "sameAs": ["https://a510.space/"]
 }
 </script>
 <style>
-  :root { --ink:#0b0b0b; --paper:#f4f2ee; --mute:rgba(244,242,238,.62); --line:rgba(244,242,238,.22); }
+  :root { --ink:#0b0b0b; --paper:#f4f2ee; --mute:rgba(244,242,238,.82); --line:rgba(244,242,238,.22); }
   * { box-sizing:border-box; margin:0; padding:0; }
   html, body { height:100%; }
   body { background:var(--ink); color:var(--paper); font-family:"Inter Tight", system-ui, -apple-system, sans-serif; -webkit-font-smoothing:antialiased; }
@@ -47,26 +46,25 @@
   .bg picture, .bg img { width:100%; height:100%; display:block; object-fit:cover; object-position:center 40%; }
   .bg img { animation:settle 2.4s cubic-bezier(.2,.7,.2,1) both; }
   .bg::after { content:""; position:absolute; inset:0;
-    background:linear-gradient(180deg, rgba(11,11,11,.70) 0%, rgba(11,11,11,.22) 30%, rgba(11,11,11,.48) 55%, rgba(11,11,11,.92) 100%); }
+    background:linear-gradient(180deg, rgba(11,11,11,.72) 0%, rgba(11,11,11,.45) 35%, rgba(11,11,11,.45) 65%, rgba(11,11,11,.85) 100%); }
   @keyframes settle { from { transform:scale(1.06); opacity:.0; } to { transform:scale(1); opacity:1; } }
   header, main, footer { position:relative; z-index:1; padding:0 clamp(20px, 5vw, 72px); }
-  header { display:flex; justify-content:space-between; align-items:center; padding-top:clamp(20px,3.2vw,40px); }
-  .mark { font-family:"Roboto Mono", ui-monospace, monospace; font-size:13px; letter-spacing:.32em; }
-  .mono { font-family:"Roboto Mono", ui-monospace, monospace; font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--mute); }
-  main { display:flex; flex-direction:column; justify-content:flex-end; padding-bottom:clamp(28px,5vh,64px); }
-  h1 { font-weight:300; line-height:.98; letter-spacing:-.02em; font-size:clamp(44px, 8.4vw, 128px); }
-  h1 span { display:block; }
-  h1 .sub { font-weight:400; letter-spacing:-.01em; font-size:clamp(20px, 2.6vw, 38px); line-height:1.15; margin-top:clamp(14px,2vw,24px); color:var(--paper); max-width:18em; }
-  .what { margin-top:clamp(18px,2.4vw,28px); }
+  header { display:flex; justify-content:flex-start; align-items:center; padding-top:clamp(20px,3.2vw,40px); }
+  .brand { display:flex; align-items:center; gap:14px; border:0; }
+  .logo { width:30px; height:30px; color:var(--paper); }
+  .mark { font-family:"Roboto Mono", ui-monospace, monospace; font-size:14px; letter-spacing:.32em; }
+  main { display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; }
+  h1 { font-weight:300; line-height:.95; letter-spacing:-.025em; font-size:clamp(64px, 13vw, 210px); text-transform:uppercase; }
+  .lead { margin-top:clamp(14px,2vw,26px); font-weight:400; font-size:clamp(20px, 2.8vw, 40px); letter-spacing:-.005em; }
+  .sub { margin-top:clamp(10px,1.4vw,18px); font-size:clamp(14px,1.25vw,18px); color:var(--mute); max-width:34em; line-height:1.45; }
   footer { border-top:1px solid var(--line); margin:0 clamp(20px, 5vw, 72px); padding:18px 0 clamp(20px,3vw,32px);
-    display:flex; flex-wrap:wrap; gap:14px 40px; justify-content:space-between; align-items:baseline; }
-  footer nav { display:flex; flex-wrap:wrap; gap:10px 32px; }
+    display:flex; flex-wrap:wrap; gap:10px 36px; justify-content:center; }
   a { color:var(--paper); text-decoration:none; border-bottom:1px solid transparent; transition:border-color .25s, opacity .25s; }
   a:hover { border-bottom-color:var(--paper); }
   .contact { font-size:15px; letter-spacing:.01em; }
   @media (max-width:760px) {
     .bg img { object-position:30% 50%; }
-    footer { flex-direction:column; }
+    footer { flex-direction:column; align-items:center; }
   }
   @media (prefers-reduced-motion:reduce) { .bg img { animation:none; } }
 </style>
@@ -82,27 +80,18 @@
   </div>
 
   <header>
-    <div class="mark">A510</div>
-    <div class="mono">с 2014 года</div>
+    <a class="brand" href="/" aria-label="A510"><svg class="logo" viewBox="0 0 1000 1000" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="40"><path d="M50 455v-253.1l202.5 -151.9 202.5 151.9v253.1z" fill="currentColor"/><path d="M50 455v-253.1l202.5 -151.9 202.5 151.9v253.1z" transform="translate(495)"/><path d="M50 455v-253.1l202.5 -151.9 202.5 151.9v253.1z" transform="translate(0,495)"/><path d="M50 455v-253.1l202.5 -151.9 202.5 151.9v253.1z" transform="translate(495,495)"/></g></svg><span class="mark">A510</span></a>
   </header>
 
   <main>
-    <p class="mono">Бюро A510</p>
-    <h1>
-      <span>Архитектура</span>
-      <span>коттеджных посёлков</span>
-      <span class="sub">Мастер-план, дома, ландшафт и интерьеры — одной командой, от участка до рабочих чертежей.</span>
-    </h1>
-    <p class="mono what">Новый сайт готовится · Работаем по всей России</p>
+    <h1>Бюро A510</h1>
+    <p class="lead">Архитектура коттеджных посёлков</p>
+    <p class="sub">Мастер-план, дома, ландшафт и интерьеры — одной командой, от участка до рабочих чертежей.</p>
   </main>
 
   <footer>
-    <nav>
-      <a class="contact" href="tel:+74955327054">+7 495 532-70-54</a>
-      <a class="contact" href="mailto:bureau.A510@gmail.com">bureau.A510@gmail.com</a>
-      <a class="contact" href="https://a510.space/">Портфолио — a510.space</a>
-    </nav>
-    <div class="mono">На фото — посёлок «Динамика», мастер-план A510</div>
+    <a class="contact" href="mailto:bureau.A510@gmail.com">bureau.A510@gmail.com</a>
+    <a class="contact" href="https://a510.space/">Портфолио — a510.space</a>
   </footer>
 </div>
 </body>
